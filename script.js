@@ -42,7 +42,7 @@ let DATA = {
     ]},
   },
   "Kantin Luar MA": {
-    "Jus": { wa:"6280000000000", namaQRIS:"JUS", qrisImg:"", menus:[
+    "Jus": { wa:"6280000000000", namaQRIS:"JUS", qrisImg:"qris-jus", menus:[
       {nama:'Jus Buah', harga:null},
     ]},
     "Gado-Gado": { wa:"6280000000000", namaQRIS:"GADO-GADO", qrisImg:"", menus:[
