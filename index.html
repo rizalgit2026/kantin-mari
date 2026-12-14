@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kantin MA - Pesan Menu</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- BERANDA -->
+<div id="page-beranda">
+  <div class="header"><h1>🍽️ KANTIN MA</h1><p>Pesan Makan Tanpa Antri</p></div>
+  <div class="container">
+    <div class="card" style="text-align:center"><h2>Selamat Datang!</h2><p>Mau pesan di kantin mana?</p>
+    <button class="btn-green" onclick="show('page-pilih')">MULAI PESAN ➜</button></div>
+    <div class="card"><b style="color:#0B6B3A">Cara Pesan:</b><br>1. Pilih Kantin MA / Luar MA<br>2. Pilih Kantin di Dalamnya<br>3. Pilih Menu<br>4. Tulis Catatan<br>5. Kirim ke WA Kantin itu<br>6. Bayar pakai QRIS Kantin itu</div>
+  </div>
+</div>
+
+<!-- PILIH KANTIN BESAR -->
+<div id="page-pilih" class="hidden">
+  <div class="header"><h1>Pilihan Kantin</h1></div>
+  <div class="container">
+    <div class="card"><h3>🏫 Kantin MA</h3><p>Kantin MA ada <b>7 Kantin</b></p><button class="btn-green" onclick="pilihKantinBesar('Kantin MA')">Masuk Kantin MA ➜</button></div>
+    <div class="card"><h3>🌍 Kantin Luar MA</h3><p>Kantin Luar MA ada <b>9 Kantin</b></p><button class="btn-green" onclick="pilihKantinBesar('Kantin Luar MA')">Masuk Kantin Luar MA ➜</button></div>
+    <button class="btn-grey" onclick="show('page-beranda')">← Kembali</button>
+  </div>
+</div>
+
+<!-- PILIH KANTIN DI DALAM -->
+<div id="page-kantin" class="hidden">
+  <div class="header"><h1 id="judulBesar">Kantin MA</h1><p>Pilih kantin di dalamnya</p></div>
+  <div class="container"><div id="daftarKantin"></div><button class="btn-grey" onclick="show('page-pilih')">← Ganti Kantin Besar</button></div>
+</div>
+
+<!-- MENU KANTIN -->
+<div id="page-menu" class="hidden">
+  <div class="header"><h1 id="judulKantin">Kantin 1</h1><p id="infoKantin"></p></div>
+  <div class="container">
+    <button class="btn-grey" onclick="show('page-kantin')">← Ganti Kantin</button><br><br>
+    <div class="card">
+      <input id="nama" placeholder="Nama Pemesan">
+      <input id="lantai" placeholder="Lantai 2D">
+      <textarea id="catatan" placeholder="Catatan untuk kantin"></textarea>
+      <div id="daftarMenu"></div>
+    </div>
+    <div class="card"><h3>Keranjang 🛒</h3><div id="keranjang">Belum ada pesanan</div><h3 id="total">Total: Konfirmasi di WA</h3><button class="btn-green" onclick="pesanWA()">PESAN KE WA KANTIN 📩</button></div>
+  </div>
+</div>
+
+<!-- QRIS KANTIN -->
+<div id="page-qris" class="hidden">
+  <div class="header"><h1>Bayar Pakai QRIS</h1></div>
+  <div class="container"><div class="card" style="text-align:center"><h3 id="totalQRIS">Total: Konfirmasi di WA</h3><p>Bayar ke <b id="namaKantinQRIS"></b>:</p><div class="qris-box" id="qrisBox">QRIS BELUM DIPASANG</div><p><small id="infoWA">WA Kantin: -</small></p>
+  <button class="btn-green" onclick="downloadQRIS()">DOWNLOAD QRIS ⬇️</button><br><br>
+  <button class="btn-green" onclick="kirimBukti()">KIRIM BUKTI KE WA KANTIN ✅</button><br><br><button class="btn-grey" onclick="show('page-menu')">← Kembali ke Menu</button></div></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
