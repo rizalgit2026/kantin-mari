@@ -45,7 +45,7 @@ let DATA = {
     "Jus": { wa:"6280000000000", namaQRIS:"JUICE BUAH ATIS, GAMBIR", qrisImg:"qris-jus.jpg", menus:[
       {nama:'Jus Buah', harga:null},
     ]},
-    "Gado-Gado": { wa:"087788640317", namaQRIS:"GADO-GADO AWA", qrisImg:"qris-gadogado.jpg", menus:[
+    "Gado-Gado": { wa:"6287788640317", namaQRIS:"GADO-GADO AWA", qrisImg:"qris-gadogado.jpg", menus:[
       {nama:'Gado Gado', harga:null},
       {nama:'Telor', harga:null},
       {nama:'Nasi', harga:null},
